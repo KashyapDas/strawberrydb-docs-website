@@ -11,8 +11,8 @@ export function PlaygroundPage() {
   const [mode, setMode] = useState<PlaygroundMode>('operations');
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-      <div className="mb-8 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+    <div className="mx-auto w-full min-w-0 max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <div className="mb-8 flex min-w-0 flex-col justify-between gap-5 lg:flex-row lg:items-end">
         <div>
           <Badge variant="leaf">Interactive Studio</Badge>
           <h1 className="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
@@ -25,7 +25,7 @@ export function PlaygroundPage() {
           </p>
         </div>
 
-        <div className="inline-flex flex-wrap rounded-xl border border-obsidian-700 bg-obsidian-900 p-1">
+        <div className="flex w-full max-w-full flex-wrap rounded-xl border border-obsidian-700 bg-obsidian-900 p-1 lg:w-fit">
           <button
             type="button"
             onClick={() => setMode('operations')}
