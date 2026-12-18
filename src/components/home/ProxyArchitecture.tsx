@@ -27,7 +27,7 @@ export function ProxyArchitecture() {
   }, [engine]);
 
   return (
-    <section ref={sectionRef} className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+    <section ref={sectionRef} className="mx-auto w-full min-w-0 max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
       <div data-reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
         <div>
           <p className="text-xs font-semibold uppercase tracking-widest text-berry-400">
@@ -43,7 +43,7 @@ export function ProxyArchitecture() {
           </p>
         </div>
 
-        <div className="inline-flex rounded-xl border border-obsidian-700 bg-obsidian-900 p-1">
+        <div className="flex w-fit max-w-full flex-wrap rounded-xl border border-obsidian-700 bg-obsidian-900 p-1">
           {([
             { id: 'both', label: 'Dual View' },
             { id: 'postgres', label: 'PostgreSQL' },
@@ -68,11 +68,11 @@ export function ProxyArchitecture() {
       <div
         ref={pulseRef}
         data-reveal
-        className="mt-10 rounded-3xl border border-obsidian-700/80 bg-obsidian-900/60 p-6 shadow-panel lg:p-10"
+        className="mt-10 min-w-0 rounded-3xl border border-obsidian-700/80 bg-obsidian-900/60 p-3 shadow-panel sm:p-6 lg:p-10"
       >
-        <div className="grid items-center gap-6 lg:grid-cols-[1fr_auto_1fr_auto_1fr]">
+        <div className="grid min-w-0 items-center gap-6 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)]">
           {/* Step 1 */}
-          <div className="flow-node rounded-2xl border border-berry-500/35 bg-obsidian-950 p-5">
+          <div className="flow-node min-w-0 rounded-2xl border border-berry-500/35 bg-obsidian-950 p-4 sm:p-5">
             <div className="flex items-center gap-2.5">
               <StrawberryLogo size={24} />
               <span className="text-xs font-semibold uppercase tracking-wider text-berry-300">
@@ -93,7 +93,7 @@ export function ProxyArchitecture() {
           </div>
 
           {/* Step 2 */}
-          <div className="flow-node gradient-border-berry rounded-2xl bg-obsidian-950 p-5">
+          <div className="flow-node gradient-border-berry min-w-0 rounded-2xl bg-obsidian-950 p-4 sm:p-5">
             <div className="flex items-center gap-2">
               <Sparkles className="h-4 w-4 text-seed-400" />
               <span className="text-xs font-semibold uppercase tracking-wider text-seed-300">
