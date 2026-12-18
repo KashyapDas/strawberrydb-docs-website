@@ -7,20 +7,46 @@
     scroll-behavior: smooth;
     background-color: #09070b;
     color: #f4f4f5;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   body {
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
     background-color: #09070b;
-    overflow-x: hidden;
+    overflow-x: clip;
+    min-width: 320px;
+  }
+
+  #root {
+    min-height: 100vh;
+    overflow-x: clip;
   }
 
   h1, h2, h3, h4 {
     font-family: 'Space Grotesk', system-ui, sans-serif;
+    overflow-wrap: anywhere;
   }
 
   code, pre {
     font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  img, svg, video, canvas {
+    max-width: 100%;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid #fb7185;
+    outline-offset: 3px;
   }
 }
 
@@ -83,4 +109,100 @@
 /* Thin scrollbar for code panels */
 .code-scroll::-webkit-scrollbar {
   height: 6px;
+}
+
+/* Responsive safety nets for documentation, code samples and data-heavy views. */
+@layer components {
+  .responsive-table,
+  table {
+    max-width: 100%;
+  }
+
+  pre {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    white-space: pre;
+  }
+
+  code {
+    overflow-wrap: anywhere;
+  }
+
+  input, select, textarea {
+    max-width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  .bg-dot-grid {
+    background-size: 20px 20px;
+  }
+
+  /* Keep wide code samples and tables inside their own scroll region. */
+  pre, .code-scroll, [class*="overflow-x-auto"] {
+    max-width: 100%;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  /* Prevent long technical identifiers from widening cards and grids. */
+  [class*="rounded-2xl"], [class*="rounded-3xl"] {
+    min-width: 0;
+  }
+
+  .hero-emblem {
+    width: 100%;
+  }
+
+  button, a {
+    touch-action: manipulation;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-stagger h1,
+  h1 {
+    letter-spacing: -0.035em;
+  }
+
+  /* Stack command pills and compact action groups on narrow phones. */
+  .hero-stagger.inline-flex {
+    width: 100%;
+  }
+
+  .hero-stagger.inline-flex code {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .hero-stagger.inline-flex button {
+    flex-shrink: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
