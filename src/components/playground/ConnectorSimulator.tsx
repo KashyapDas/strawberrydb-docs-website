@@ -107,11 +107,11 @@ ${JSON.stringify(previewObj, null, 2)}`,
   }, [direction, isMongoToPg, parsedItems, effectiveDb, migrateData]);
 
   return (
-    <div className="space-y-6">
-      <div className="rounded-2xl border border-obsidian-700/80 bg-obsidian-900/60 p-5">
+    <div className="min-w-0 space-y-6">
+      <div className="min-w-0 rounded-2xl border border-obsidian-700/80 bg-obsidian-900/60 p-4 sm:p-5">
         {/* Direction Switcher */}
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-obsidian-800 pb-4">
-          <div className="inline-flex rounded-xl border border-obsidian-700 bg-obsidian-950 p-1">
+          <div className="flex max-w-full flex-wrap rounded-xl border border-obsidian-700 bg-obsidian-950 p-1">
             <button
               type="button"
               onClick={() => setDirection('mongoToPostgres')}
@@ -143,7 +143,7 @@ ${JSON.stringify(previewObj, null, 2)}`,
         </div>
 
         {/* Configuration Controls */}
-        <div className="mt-5 grid gap-4 md:grid-cols-3">
+        <div className="mt-5 grid min-w-0 gap-4 md:grid-cols-3">
           <label className="space-y-1.5 text-xs text-zinc-300">
             <span className="font-medium">
               databaseName{' '}
@@ -223,7 +223,7 @@ ${JSON.stringify(previewObj, null, 2)}`,
         )}
       </div>
 
-      <div ref={outputRef} className="grid gap-4 xl:grid-cols-2">
+      <div ref={outputRef} className="grid min-w-0 gap-4 xl:grid-cols-2">
         <CodeBlock
           code={code}
           label={`${direction}.js`}
