@@ -296,7 +296,7 @@ mongoose.model("${safeTable}", ${safeTable}Schema);`;
               )}
 
               {(field.type === 'int' || field.type === 'float') && (
-                <div className="flex flex-wrap items-center gap-3 border-t border-obsidian-800/80 pt-2.5 text-[11px] text-zinc-400 md:col-span-4">
+                <div className="flex flex-wrap items-center gap-3 border-t border-obsidian-800/80 pt-2.5 text-[11px] text-zinc-400 lg:col-span-4">
                   <label className="flex items-center gap-1.5">
                     min (Mongo)
                     <input
