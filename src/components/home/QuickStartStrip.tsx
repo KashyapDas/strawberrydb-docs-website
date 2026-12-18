@@ -7,7 +7,7 @@ export function QuickStartStrip() {
   const ref = useGsapReveal<HTMLElement>();
 
   return (
-    <section ref={ref} className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-20">
+    <section ref={ref} className="mx-auto w-full min-w-0 max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-20">
       <div data-reveal className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p className="text-xs font-semibold uppercase tracking-widest text-leaf-400">
@@ -26,7 +26,7 @@ export function QuickStartStrip() {
         </Link>
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-3">
+      <div className="grid min-w-0 gap-5 lg:grid-cols-3">
         <div data-reveal className="space-y-3">
           <div className="flex items-center gap-2 text-sm font-semibold text-white">
             <span className="flex h-6 w-6 items-center justify-center rounded-full bg-berry-600 text-xs">
