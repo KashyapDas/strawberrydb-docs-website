@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
   html {
     scroll-behavior: smooth;
     background-color: #09070b;
@@ -119,15 +123,41 @@
   }
 
   pre {
+    display: block;
+    width: 100%;
+    min-width: 0;
     max-width: 100%;
+    box-sizing: border-box;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     -webkit-overflow-scrolling: touch;
     white-space: pre;
   }
 
-  code {
+  /* Keep code on one line so wide snippets scroll instead of being clipped or wrapped. */
+  pre > code {
+    display: inline-block;
+    min-width: max-content;
+    max-width: none;
+    white-space: pre;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  :not(pre) > code {
     overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .code-scroll {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: pre;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
   }
 
   input, select, textarea {
@@ -147,6 +177,8 @@
 
   /* Keep wide code samples and tables inside their own scroll region. */
   pre, .code-scroll, [class*="overflow-x-auto"] {
+    width: 100%;
+    min-width: 0;
     max-width: 100%;
     overscroll-behavior-x: contain;
     -webkit-overflow-scrolling: touch;
@@ -154,6 +186,7 @@
 
   table {
     display: block;
+    max-width: 100%;
     width: 100%;
     overflow-x: auto;
     white-space: nowrap;
