@@ -7,7 +7,7 @@ export function DocsLayout() {
   const [drawerOpen, setDrawerOpen] = useState(false);
 
   return (
-    <div className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-12">
+    <div className="mx-auto w-full min-w-0 max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-12">
       <div className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-obsidian-700 bg-obsidian-900 px-4 py-3 lg:hidden">
         <span className="text-sm font-semibold text-white">Documentation Menu</span>
         <button
@@ -36,7 +36,7 @@ export function DocsLayout() {
           </div>
         </aside>
 
-        <main className="min-w-0">
+        <main className="w-full min-w-0 overflow-visible">
           <Outlet />
         </main>
       </div>
