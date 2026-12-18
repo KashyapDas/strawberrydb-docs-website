@@ -32,8 +32,8 @@ export function OperationsExplorer() {
   }, [selectedOp, returnTrue, withCondition]);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[270px_minmax(0,1fr)]">
-      <div className="space-y-2 rounded-2xl border border-obsidian-700/80 bg-obsidian-900/60 p-3">
+    <div className="grid min-w-0 gap-6 lg:grid-cols-[270px_minmax(0,1fr)]">
+      <div className="min-w-0 space-y-2 rounded-2xl border border-obsidian-700/80 bg-obsidian-900/60 p-3">
         <p className="px-2 pb-1 text-[11px] font-semibold uppercase tracking-widest text-zinc-500">
           Select API Method
         </p>
@@ -59,7 +59,7 @@ export function OperationsExplorer() {
         })}
       </div>
 
-      <div className="space-y-5">
+      <div className="min-w-0 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-obsidian-700/80 bg-obsidian-900/60 p-4">
           <div>
             <div className="flex items-center gap-2">
@@ -111,7 +111,7 @@ export function OperationsExplorer() {
 
         <div ref={outputRef} className="space-y-4">
           <CodeBlock code={snippets.unified} label="Unified StrawberryDB API" accent="berry" />
-          <div className="grid gap-4 xl:grid-cols-2">
+          <div className="grid min-w-0 gap-4 xl:grid-cols-2">
             <CodeBlock code={snippets.postgres} label="PostgreSQL (pg.Pool)" accent="sql" />
             <CodeBlock code={snippets.mongo} label="MongoDB (mongoose)" accent="mongo" />
           </div>
