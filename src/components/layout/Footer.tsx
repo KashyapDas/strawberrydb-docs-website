@@ -6,8 +6,8 @@ import { LINKS } from '../../data/links';
 export function Footer() {
   return (
     <footer className="border-t border-obsidian-800 bg-obsidian-950/90">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-4">
+      <div className="mx-auto w-full min-w-0 max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="grid min-w-0 gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
             <Link to="/" className="inline-flex items-center gap-2.5">
               <StrawberryLogo size={28} />
