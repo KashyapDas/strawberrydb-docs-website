@@ -195,7 +195,7 @@ mongoose.model("${safeTable}", ${safeTable}Schema);`;
           {fields.map((field) => (
             <div
               key={field.id}
-              className="grid items-center gap-3 rounded-xl border border-obsidian-700/70 bg-obsidian-950/75 p-3.5 md:grid-cols-[1.1fr_0.9fr_1fr_auto]"
+              className="grid items-center gap-3 rounded-xl border border-obsidian-700/70 bg-obsidian-950/75 p-3.5 lg:grid-cols-[1.1fr_0.9fr_1fr_auto]"
             >
               <input
                 type="text"
@@ -255,7 +255,7 @@ mongoose.model("${safeTable}", ${safeTable}Schema);`;
               </div>
 
               {field.type === 'string' && (
-                <div className="flex flex-wrap items-center gap-3 border-t border-obsidian-800/80 pt-2.5 text-[11px] text-zinc-400 md:col-span-4">
+                <div className="flex flex-wrap items-center gap-3 border-t border-obsidian-800/80 pt-2.5 text-[11px] text-zinc-400 lg:col-span-4">
                   <label className="flex items-center gap-1.5">
                     minLength
                     <input
