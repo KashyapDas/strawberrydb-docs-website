@@ -64,7 +64,7 @@ export function CodeBlock({
         </button>
       </div>
       <pre
-        className={`code-scroll max-w-full overflow-x-auto overscroll-x-contain font-mono text-[12px] leading-relaxed text-zinc-200 sm:text-[13px] ${
+        className={`code-scroll w-full min-w-0 max-w-full overflow-x-auto overscroll-x-contain font-mono text-[12px] leading-relaxed text-zinc-200 sm:text-[13px] ${
           compact ? 'p-3.5' : 'p-3.5 sm:p-4 md:p-5'
         }`}
       >
