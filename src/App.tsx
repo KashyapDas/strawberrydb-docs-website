@@ -16,10 +16,10 @@ import { NotFoundPage } from './pages/NotFoundPage';
 
 export default function App() {
   return (
-    <div className="flex min-h-screen w-100 overflow-x-hidden flex-col bg-obsidian-950 text-zinc-100">
+    <div className="flex min-h-screen w-full min-w-0 flex-col bg-obsidian-950 text-zinc-100">
       <ScrollToTop />
       <Navbar />
-      <div className="flex-1">
+      <div className="min-w-0 flex-1">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/docs" element={<DocsLayout />}>
