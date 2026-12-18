@@ -7,15 +7,15 @@ export function OpenSourceBanner() {
   const ref = useGsapReveal<HTMLElement>();
 
   return (
-    <section ref={ref} className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+    <section ref={ref} className="mx-auto w-full min-w-0 max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
       <div
         data-reveal
-        className="gradient-border-berry relative overflow-hidden rounded-3xl bg-gradient-to-br from-obsidian-850 via-[#1b0f1b] to-obsidian-900 p-8 shadow-berry-glow sm:p-10 lg:p-12"
+        className="gradient-border-berry relative min-w-0 overflow-hidden rounded-3xl bg-gradient-to-br from-obsidian-850 via-[#1b0f1b] to-obsidian-900 p-5 shadow-berry-glow sm:p-10 lg:p-12"
       >
         <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-berry-600/20 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-leaf-500/10 blur-3xl" />
 
-        <div className="relative z-10 grid items-center gap-8 lg:grid-cols-[1.3fr_0.7fr]">
+        <div className="relative z-10 grid min-w-0 items-center gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)]">
           <div>
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-leaf-500/30 bg-leaf-500/10 px-3 py-1 text-xs font-medium text-leaf-300">
               <GitPullRequest className="h-3.5 w-3.5" />
