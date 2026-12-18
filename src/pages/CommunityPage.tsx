@@ -27,7 +27,7 @@ export function CommunityPage() {
   const ref = useGsapReveal<HTMLDivElement>();
 
   return (
-    <div ref={ref} className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+    <div ref={ref} className="mx-auto w-full min-w-0 max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
       <div data-reveal className="text-center">
         <div className="mb-4 flex justify-center">
           <StrawberryLogo size={64} withGlow className="animate-float-slow" />
@@ -74,14 +74,14 @@ export function CommunityPage() {
         </div>
       </div>
 
-      <div className="mt-14 grid gap-5 md:grid-cols-3">
+      <div className="mt-14 grid min-w-0 gap-5 md:grid-cols-3">
         {STEPS.map((step) => {
           const Icon = step.icon;
           return (
             <div
               key={step.title}
               data-reveal
-              className="rounded-2xl border border-obsidian-700/80 bg-obsidian-900/70 p-6"
+              className="min-w-0 rounded-2xl border border-obsidian-700/80 bg-obsidian-900/70 p-5 sm:p-6"
             >
               <div className="inline-flex rounded-xl border border-berry-500/30 bg-berry-500/10 p-2.5 text-berry-300">
                 <Icon className="h-5 w-5" />
@@ -93,7 +93,7 @@ export function CommunityPage() {
         })}
       </div>
 
-      <div data-reveal className="mt-12 grid gap-6 lg:grid-cols-2">
+      <div data-reveal className="mt-12 grid min-w-0 gap-6 lg:grid-cols-2">
         <div className="space-y-3">
           <h3 className="font-display text-xl font-semibold text-white">Clone the Repository</h3>
           <CodeBlock
