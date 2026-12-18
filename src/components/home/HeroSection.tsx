@@ -65,7 +65,7 @@ export function HeroSection() {
       <div className="hero-orb-2 pointer-events-none absolute right-10 top-24 h-80 w-80 rounded-full bg-leaf-500/10 blur-[110px]" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 pb-20 pt-16 sm:px-6 lg:px-8 lg:pb-28 lg:pt-24">
-        <div className="grid items-center gap-12 lg:grid-cols-[1.25fr_0.75fr]">
+        <div className="grid min-w-0 items-center gap-12 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)]">
           <div>
             <div className="hero-stagger flex flex-wrap items-center gap-2.5">
               <Badge variant="berry">
@@ -88,9 +88,9 @@ export function HeroSection() {
             </p>
 
             {/* Install command pill */}
-            <div className="hero-stagger mt-7 inline-flex max-w-full items-center gap-3 rounded-xl border border-obsidian-700 bg-obsidian-900/90 px-4 py-2.5 shadow-panel">
+            <div className="hero-stagger mt-7 flex w-full min-w-0 max-w-full items-center gap-3 rounded-xl sm:inline-flex sm:w-auto border border-obsidian-700 bg-obsidian-900/90 px-4 py-2.5 shadow-panel">
               <span className="select-none font-mono text-xs text-leaf-400">$</span>
-              <code className="truncate font-mono text-sm text-zinc-100">{LINKS.installCmd}</code>
+              <code className="min-w-0 flex-1 truncate font-mono text-xs text-zinc-100 sm:text-sm">{LINKS.installCmd}</code>
               <button
                 type="button"
                 onClick={copyInstall}
@@ -139,7 +139,7 @@ export function HeroSection() {
           </div>
 
           {/* Right visual emblem */}
-          <div className="hero-emblem flex items-center justify-center">
+          <div className="hero-emblem flex min-w-0 items-center justify-center">
             <div className="gradient-border-berry relative flex w-full max-w-sm flex-col items-center rounded-3xl bg-obsidian-900/80 p-8 text-center shadow-berry-glow">
               <div className="pointer-events-none absolute inset-0 rounded-3xl bg-[radial-gradient(circle_at_50%_30%,rgba(244,63,94,0.18),transparent_65%)]" />
               <div className="relative animate-float-slow">
