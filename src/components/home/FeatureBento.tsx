@@ -50,7 +50,7 @@ export function FeatureBento() {
   const ref = useGsapReveal<HTMLElement>();
 
   return (
-    <section ref={ref} className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-20">
+    <section ref={ref} className="mx-auto w-full min-w-0 max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-20">
       <div data-reveal className="text-center">
         <p className="text-xs font-semibold uppercase tracking-widest text-berry-400">
           Core Capabilities
@@ -60,14 +60,14 @@ export function FeatureBento() {
         </h2>
       </div>
 
-      <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 grid min-w-0 gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {FEATURES.map((feat) => {
           const Icon = feat.icon;
           return (
             <div
               key={feat.title}
               data-reveal
-              className="group rounded-2xl border border-obsidian-700/80 bg-obsidian-900/70 p-6 transition hover:-translate-y-1 hover:border-berry-500/40"
+              className="group min-w-0 rounded-2xl border border-obsidian-700/80 bg-obsidian-900/70 p-5 transition sm:p-6 hover:-translate-y-1 hover:border-berry-500/40"
             >
               <div className={`inline-flex rounded-xl border p-2.5 ${feat.accent}`}>
                 <Icon className="h-5 w-5" />
