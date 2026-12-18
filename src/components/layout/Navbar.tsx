@@ -16,7 +16,7 @@ export function Navbar() {
 
   return (
     <header className="bg-glass sticky top-0 z-50 border-b border-obsidian-700/70">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 min-w-0 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <Link
           to="/"
           className="group flex items-center gap-2.5 focus:outline-none"
